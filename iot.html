@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boltz Club | Intro to IoT</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Sidebar -->
+    <nav class="sidebar">
+      <div class="flex items-center gap-2 mb-8">
+        <i class="fa-solid fa-bolt text-gradient" style="font-size: 28px;"></i>
+        <h2 class="text-gradient" style="font-size: 1.2rem; margin: 0;">BOLTZ CLUB</h2>
+      </div>
+      
+      <div class="flex flex-col gap-2">
+        <a href="index.html" class="nav-link">
+          <i class="fa-solid fa-table-columns"></i>
+          <span>Dashboard</span>
+        </a>
+        <a href="cloud.html" class="nav-link">
+          <i class="fa-solid fa-cloud"></i>
+          <span>Cloud Computing</span>
+        </a>
+        <a href="iot.html" class="nav-link active">
+          <i class="fa-solid fa-microchip"></i>
+          <span>IoT Roadmap</span>
+        </a>
+        <a href="schedule.html" class="nav-link">
+          <i class="fa-solid fa-calendar-days"></i>
+          <span>Study Schedule</span>
+        </a>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <div class="animate-fade-in delay-200">
+        <header class="mb-8">
+          <div class="flex items-center gap-3 mb-2">
+            <i class="fa-solid fa-microchip text-gradient" style="font-size: 32px;"></i>
+            <h1>Intro to IoT</h1>
+          </div>
+          <p class="text-secondary">12-Week NPTEL Roadmap</p>
+        </header>
+
+        <div class="glass-card mb-8">
+          <h2 class="mb-4" style="font-size: 1.25rem;">Course Goals</h2>
+          <div class="grid grid-cols-1 md-grid-cols-2 gap-4">
+            <div class="flex items-center gap-3 p-3" style="background: rgba(255,255,255,0.02); border-radius: 8px;">
+              <i class="fa-solid fa-microchip text-purple"></i>
+              <span>Learn sensors & actuators</span>
+            </div>
+            <div class="flex items-center gap-3 p-3" style="background: rgba(255,255,255,0.02); border-radius: 8px;">
+              <i class="fa-solid fa-mobile-screen-button text-purple"></i>
+              <span>Understand IoT architecture</span>
+            </div>
+            <div class="flex items-center gap-3 p-3" style="background: rgba(255,255,255,0.02); border-radius: 8px;">
+              <i class="fa-solid fa-lock text-purple"></i>
+              <span>Explore smart devices</span>
+            </div>
+            <div class="flex items-center gap-3 p-3" style="background: rgba(255,255,255,0.02); border-radius: 8px;">
+              <i class="fa-solid fa-wifi text-purple"></i>
+              <span>Connect IoT with cloud</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Timeline -->
+        <div class="timeline-container pl-8 border-l-2 mb-8">
+          <div class="timeline-item mb-8">
+            <div class="timeline-dot dot-purple"></div>
+            <h3 class="mb-2">Weeks 1-2: IoT Basics</h3>
+            <p class="text-secondary">Sensors & Actuators.</p>
+          </div>
+          <div class="timeline-item mb-8">
+            <div class="timeline-dot dot-purple"></div>
+            <h3 class="mb-2">Weeks 3-4: Architecture</h3>
+            <p class="text-secondary">IoT Architecture & Smart Devices.</p>
+          </div>
+          <div class="timeline-item mb-8">
+            <div class="timeline-dot dot-purple"></div>
+            <h3 class="mb-2">Weeks 5-6: Communication</h3>
+            <p class="text-secondary">MQTT, Wi-Fi Communication & Data Transmission.</p>
+          </div>
+          <div class="timeline-item mb-8">
+            <div class="timeline-dot dot-purple"></div>
+            <h3 class="mb-2">Weeks 7-8: Integration</h3>
+            <p class="text-secondary">Cloud + IoT Integration & Smart Home Concepts.</p>
+          </div>
+          <div class="timeline-item mb-8">
+            <div class="timeline-dot dot-purple"></div>
+            <h3 class="mb-2">Weeks 9-10: Advanced IoT</h3>
+            <p class="text-secondary">IoT Security & Industrial Applications.</p>
+          </div>
+          <div class="timeline-item mb-8">
+            <div class="timeline-dot dot-purple"></div>
+            <h3 class="mb-2">Weeks 11-12: Revision</h3>
+            <p class="text-secondary">Exam Preparation.</p>
+          </div>
+        </div>
+
+        <div class="glass-card mb-4" style="border-left: 4px solid var(--accent-cyan);">
+          <h3 class="mb-4">Mini Projects</h3>
+          <ul class="flex flex-col gap-2" style="list-style: none;">
+            <li class="flex gap-2"><span class="text-gradient font-bold">✅</span> Smart Street Light</li>
+            <li class="flex gap-2"><span class="text-gradient font-bold">✅</span> Smart Irrigation System</li>
+            <li class="flex gap-2"><span class="text-gradient font-bold">✅</span> Temperature Monitoring System</li>
+          </ul>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

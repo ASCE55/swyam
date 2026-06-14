@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boltz Club | Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Sidebar -->
+    <nav class="sidebar">
+      <div class="flex items-center gap-2 mb-8">
+        <i class="fa-solid fa-bolt text-gradient" style="font-size: 28px;"></i>
+        <h2 class="text-gradient" style="font-size: 1.2rem; margin: 0;">BOLTZ CLUB</h2>
+      </div>
+      
+      <div class="flex flex-col gap-2">
+        <a href="index.html" class="nav-link active">
+          <i class="fa-solid fa-table-columns"></i>
+          <span>Dashboard</span>
+        </a>
+        <a href="cloud.html" class="nav-link">
+          <i class="fa-solid fa-cloud"></i>
+          <span>Cloud Computing</span>
+        </a>
+        <a href="iot.html" class="nav-link">
+          <i class="fa-solid fa-microchip"></i>
+          <span>IoT Roadmap</span>
+        </a>
+        <a href="schedule.html" class="nav-link">
+          <i class="fa-solid fa-calendar-days"></i>
+          <span>Study Schedule</span>
+        </a>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <div class="animate-fade-in">
+        <header class="mb-8">
+          <h1 class="text-gradient">Welcome back, Mugi</h1>
+          <p class="text-secondary">Track your EEE × Cloud × IoT × AI Roadmap</p>
+        </header>
+
+        <div class="grid grid-cols-1 md-grid-cols-2 gap-6 mb-8">
+          <!-- Student Profile -->
+          <div class="glass-card">
+            <div class="flex items-center justify-between mb-4">
+              <h2 style="font-size: 1.25rem;">Student Profile</h2>
+              <i class="fa-solid fa-award text-gradient"></i>
+            </div>
+            <ul class="flex flex-col gap-2" style="list-style: none;">
+              <li><span class="text-secondary">Department:</span> EEE</li>
+              <li><span class="text-secondary">Status:</span> 2nd Year</li>
+              <li><span class="text-secondary">Goal:</span> 2nd Year Internship</li>
+              <li><span class="text-secondary">Interests:</span> AI + Cloud + IoT + Software</li>
+            </ul>
+          </div>
+
+          <!-- Mission 2026 -->
+          <div class="glass-card">
+            <div class="flex items-center justify-between mb-4">
+              <h2 style="font-size: 1.25rem;">Mission 2026</h2>
+              <i class="fa-solid fa-bullseye text-gradient"></i>
+            </div>
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center gap-3">
+                <i class="fa-solid fa-circle-check text-secondary"></i>
+                <span>Complete 2 NPTEL Courses</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <i class="fa-solid fa-circle-check text-secondary"></i>
+                <span>Build 2 Mini Projects</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <i class="fa-solid fa-circle-check text-secondary"></i>
+                <span>Create LinkedIn Profile</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <i class="fa-solid fa-circle-check text-secondary"></i>
+                <span>Apply for Internship</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Active Courses -->
+        <div class="glass-card mb-8">
+          <h2 style="font-size: 1.25rem; margin-bottom: 1rem;">Active Courses</h2>
+          <div class="grid grid-cols-1 md-grid-cols-2 gap-6">
+            <div class="p-4 rounded" style="background: rgba(255,255,255,0.02); border: 1px solid var(--glass-border);">
+              <h3 class="mb-2">Cloud Computing</h3>
+              <p class="text-secondary text-sm mb-4">NPTEL - 12 Weeks</p>
+              <div style="background: rgba(255,255,255,0.1); border-radius: 3px; height: 6px; width: 100%;" class="mb-2">
+                <div style="width: 15%; height: 6px; border-radius: 3px; background: var(--accent-cyan);"></div>
+              </div>
+              <a href="https://onlinecourses.nptel.ac.in/noc26_cs55/preview" target="_blank" class="btn btn-glass" style="display: block; box-sizing: border-box;">Go to Portal</a>
+            </div>
+            <div class="p-4 rounded" style="background: rgba(255,255,255,0.02); border: 1px solid var(--glass-border);">
+              <h3 class="mb-2">Intro to IoT</h3>
+              <p class="text-secondary text-sm mb-4">NPTEL - 12 Weeks</p>
+              <div style="background: rgba(255,255,255,0.1); border-radius: 3px; height: 6px; width: 100%;" class="mb-2">
+                <div style="width: 15%; height: 6px; border-radius: 3px; background: var(--accent-purple);"></div>
+              </div>
+              <a href="https://onlinecourses.nptel.ac.in/noc26_cs37/preview" target="_blank" class="btn btn-glass" style="display: block; box-sizing: border-box;">Go to Portal</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="text-center py-8">
+          <p style="font-style: italic; color: var(--text-secondary);">"Small progress every week becomes big success in the future."</p>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
